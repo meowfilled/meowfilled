@@ -1,4 +1,4 @@
-<img width="400" height="271" alt="_ (6)" src="https://github.com/user-attachments/assets/0fed3125-d663-43e6-8ede-1d177db77e04" />
+<img width="600" height="274" alt="Website Programming_ FallingSnow Pure HTML, CSS, and JavaScript in Responsive Way" src="https://github.com/user-attachments/assets/e9b78681-f686-45cc-89a3-f24139a49cac" />
 
  
  ↑ mood...
