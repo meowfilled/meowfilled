@@ -7,7 +7,7 @@
 
 - - -
 
-[@bug-town](https://github.com/bug-town) - whimsical people / cute and kind people (aaaww) ♡
+[@bug-town](https://github.com/bug-town) - whimsical people / cute and kind people (aaaww, previously meowpilled) ♡
 
 
 
