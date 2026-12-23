@@ -3,7 +3,7 @@
  
  ↑ merry Christmas !
 
-[out of character atabook](https://fishcakes.atabook.org/)ㅤㅤ₊ㅤㅤin character book WIP!!!!
+out of character atabook wip.!!!!!!ㅤㅤ₊ㅤㅤin character book WIP!!!!
 
 - - -
 
